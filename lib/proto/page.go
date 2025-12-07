@@ -564,7 +564,7 @@ type PageFrame struct {
 	CrossOriginIsolatedContextType PageCrossOriginIsolatedContextType `json:"crossOriginIsolatedContextType"`
 
 	// GatedAPIFeatures (experimental) Indicated which gated APIs / features are available.
-	// TODO:始终不知道 gatedAPI 该怎么翻译
+	// 指示当前可用的 受条件限制开放的 API / 特性列表。
 	GatedAPIFeatures []PageGatedAPIFeatures `json:"gatedAPIFeatures"`
 }
 
@@ -1810,8 +1810,7 @@ type PageCreateIsolatedWorld struct {
 
 	// GrantUniveralAccess (optional) Whether or not universal access should be granted to the isolated world. This is a powerful
 	// option, use with caution.
-	// 是否应该对隔离的世界进行普遍访问。这是一个强大的选项，慎重使用。
-	// TODO：感觉翻译的不是很好，这个隔离的世界到底是啥东西
+	// 是否应为该隔离环境授予“通用访问”权限。这是一个能力很强的选项，需谨慎使用。
 	GrantUniveralAccess bool `json:"grantUniveralAccess,omitempty"`
 }
 
